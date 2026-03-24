@@ -1,9 +1,11 @@
 # PolyMind — Polymarket AI Portfolio
 
-> Prediction market signals → AI-generated investment thesis
+Built this during my time in finance after realizing the truth is where the money is — not in journalism. This tool pulls live Polymarket prediction market bets and uses AI to generate a customized stock portfolio based on where people are actually putting their money on the line. The best kind of hedge is knowing what the crowd is willing to bet, not just what they're willing to say.
 
-The insight: **the truth is where the money is**. Polymarket bets reflect real capital at risk on real outcomes — a higher-quality signal than news headlines. This app ingests those probability signals and uses Claude (Anthropic) to generate investment theses for your portfolio.
-
+ 
+Polymarket bets reflect real capital at risk on real outcomes, a higher-quality signal than news headlines. This app ingests those probability signals and uses Claude (Anthropic) to generate investment theses for your portfolio.
+"Money is more honest than headlines" 
+- as you can see i enjoyed my one-liners more than the project 
 ![PolyMind Screenshot](screenshot.png)
 
 ---
