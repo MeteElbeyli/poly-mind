@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polymarket AI Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+
+  <header>
+    <div class="logo">
+      <span class="logo-dot"></span>
+      POLY<span class="logo-accent">MIND</span>
+    </div>
+    <div class="header-sub">prediction markets → AI portfolio intelligence</div>
+  </header>
+
+  <main>
+
+    <!-- API Key Input -->
+    <section class="api-section" id="api-section">
+      <div class="api-card">
+        <div class="api-label">ANTHROPIC API KEY</div>
+        <div class="api-row">
+          <input type="password" id="api-key-input" placeholder="sk-ant-..." autocomplete="off" />
+          <button onclick="saveKey()">Connect</button>
+        </div>
+        <div class="api-hint">Your key stays in your browser. Never sent anywhere except api.anthropic.com.</div>
+      </div>
+    </section>
+
+    <!-- Market Grid -->
+    <section class="markets-section">
+      <div class="section-header">
+        <div class="section-title">LIVE SIGNALS <span class="badge" id="selected-count">4 selected</span></div>
+        <div class="section-hint">Select markets to include in your thesis</div>
+      </div>
+      <div class="markets-grid" id="markets-grid"></div>
+    </section>
+
+    <!-- Generate Button -->
+    <div class="generate-wrap">
+      <button class="generate-btn" id="gen-btn" onclick="generatePortfolio()">
+        <span id="gen-btn-text">Generate AI Portfolio Thesis</span>
+        <span class="btn-arrow">→</span>
+      </button>
+    </div>
+
+    <!-- Portfolio Output -->
+    <section class="portfolio-section" id="portfolio-section" style="display:none;">
+      <div class="section-header">
+        <div class="section-title">PORTFOLIO THESIS</div>
+        <div class="section-hint" id="portfolio-meta"></div>
+      </div>
+      <div id="portfolio-output"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Built with Anthropic Claude + Polymarket signals</span>
+    <span class="footer-sep">·</span>
+    <span>github.com/yourusername/polymind</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
